@@ -54,25 +54,6 @@
   <img alt="MCP" src="https://img.shields.io/badge/MCP-8250DF?style=flat-square" />
 </p>
 
-### 📊 GitHub 动态
-
-<p align="center">
-  <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Jackzhang144&theme=github_dark" />
-      <img width="48%" alt="JackZhang 的 GitHub 统计" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Jackzhang144&theme=github" />
-    </picture>
-  </a>
-  <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Jackzhang144&theme=github_dark" />
-      <img width="48%" alt="JackZhang 的公开仓库语言分布" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Jackzhang144&theme=github" />
-    </picture>
-  </a>
-</p>
-
-<p align="center"><sub>统计基于公开活动，语言分布按仓库数量计算。</sub></p>
-
 ---
 
 <p align="center">💬 欢迎通过项目的 Issues 交流问题、想法或改进建议。<br />也希望这些从日常需求里长出来的小项目，能帮到遇到同样问题的人。</p>
